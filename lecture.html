@@ -33,6 +33,34 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@200;300;400;600;700&family=Frank+Ruhl+Libre:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="assets/css/site.css">
+<style>
+.journey{list-style:none;margin:1.6rem 0 0;padding:0;width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid var(--line-soft)}
+.j-step{display:grid;gap:.35rem;padding:1.6rem 1.4rem;position:relative;background:linear-gradient(165deg,rgba(17,24,38,.85),rgba(11,15,25,.5))}
+.j-step+.j-step{border-inline-start:1px solid var(--line-soft)}
+.j-step+.j-step::before{content:"←";position:absolute;inset-inline-start:-.8rem;top:50%;transform:translateY(-50%);width:1.6rem;height:1.6rem;display:grid;place-items:center;background:var(--ink);border:1px solid var(--line);border-radius:50%;color:var(--gold);font-size:.85rem;line-height:1}
+.j-tag{font-size:.72rem;font-weight:700;letter-spacing:.18em;color:var(--slate)}
+.j-step strong{font-family:var(--serif);font-weight:500;font-size:var(--s-2);color:var(--bone)}
+.j-mid strong{color:var(--gold-up)}
+.j-end{background:linear-gradient(165deg,rgba(200,164,77,.16),rgba(11,15,25,.5))}
+.j-sub{color:var(--slate);font-size:var(--s--1)}
+.anchor-letter{font-family:var(--serif);font-size:2.6rem;line-height:1;color:var(--gold)}
+.lec-video{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(1.8rem,4vw,3.5rem);align-items:center}
+.lec-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--ink-3);border:1px solid var(--line)}
+.ladder{list-style:none;margin:1.4rem 0 0;padding:0;width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem}
+.rung{display:flex;gap:1rem;align-items:flex-start;padding:1.7rem 1.5rem;border:1px solid var(--line-soft);background:linear-gradient(165deg,rgba(17,24,38,.9),rgba(11,15,25,.55))}
+.rung:first-child{border-color:var(--line)}
+.rung div{display:grid;gap:.5rem}
+.rung p{color:var(--slate);font-size:var(--s--1)}
+.rung .link{justify-self:start}
+.rung-num{flex:none;width:2.4rem;height:2.4rem;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;color:var(--gold);font-family:var(--serif);font-size:1.2rem}
+.rung-meta{font-size:.74rem;font-weight:700;letter-spacing:.12em;color:var(--gold)}
+@media (max-width:62rem){
+  .journey,.ladder{grid-template-columns:1fr}
+  .j-step+.j-step{border-inline-start:0;border-top:1px solid var(--line-soft)}
+  .j-step+.j-step::before{content:"↓";inset-inline-start:50%;top:-.8rem;transform:translateX(50%)}
+  .lec-video{grid-template-columns:1fr}
+}
+</style>
 </head>
 <body>
 
@@ -63,11 +91,11 @@
       <div class="rail rail-l" aria-hidden="true"><canvas data-viz="rail" data-fade="right"></canvas></div>
   <div class="shell stack">
       <nav class="crumbs" aria-label="מיקום באתר"><a href='/'>דף הבית</a><span aria-hidden="true">·</span><span>ההרצאה מי על המושכות?</span></nav>
-      <p class="eyebrow">ההרצאה</p>
-      <h1>מי על המושכות?</h1>
+      <p class="eyebrow">ההרצאה · מי על המושכות?</p>
+      <h1>הרגע שבו יודעים מה נכון לעשות, <em class="hl">ועדיין משהו נסגר.</em></h1>
       <p class="kicker">קבלת החלטות תחת עומס, בזמן אמת</p>
       <hr class="hero-rule">
-      <p class="lede prose">כולנו מקבלים החלטות תחת לחץ. השאלה היא לא רק מה צריך להחליט, אלא מאיזה מצב פנימי אנחנו ניגשים להחלטה. ההרצאה של אסתר מיכל קציר מציעה מבט מעשי על הקשר שבין עומס, תגובות אוטומטיות, גוף, קשב ואיכות ההובלה. היא משלבת ידע, סיפורים, תרגול והזמנה לעצור רגע לפני שהאוטומט בוחר במקומנו.</p>
+      <p class="lede prose">מול הנהלה, משבר בצוות או רצף החלטות, הידע לא נעלם. מה שמשתנה הוא המצב שממנו ניגשים להחלטה. בהרצאה אני מראה איך מזהים את הרגע הזה ואיך מחזירים את המושכות תוך דקה, עם כלים שמתרגלים כבר באולם.</p>
       <div class="actions"><a class='btn btn-primary' href='/contact'>לתיאום הרצאה לחברה</a><a class="btn btn-ghost" href="https://app.backtosource-mentoring.com/" target="_blank" rel="noopener noreferrer"
    aria-label="לפתיחת האפליקציה - נפתחת באתר חיצוני בלשונית חדשה">לפתיחת האפליקציה <span class="ext" aria-hidden="true">↗</span></a></div>
     </div>
@@ -78,18 +106,14 @@
       <div class="rail rail-l" aria-hidden="true"><canvas data-viz="rail" data-fade="right"></canvas></div>
   <div class="shell stack enter">
       <div class="rail-top" aria-hidden="true"><canvas data-viz="rail" data-fade="both"></canvas></div>
-      <p class="eyebrow">הרעיון המרכזי</p>
-      <h2 class="prose">אותו גירוי, שתי דרכי תגובה</h2>
-      <p class="muted prose">בישיבה משמעותית, בשיחה מורכבת או ברגע של שינוי, לא תמיד יש זמן להיעלם לכמה שעות כדי לחשוב. דווקא אז יש ערך ליכולת לזהות את מה שקורה, לארגן את הקשב ולבחור את הצעד הבא באופן מדויק יותר.</p>
-      <div class="routes" data-viz="routes" style="margin-top:1.4rem">
-        <canvas aria-hidden="true"></canvas>
-        <div class="routes-key">
-          <span><i class="key-auto"></i> תגובה אוטומטית - יוצאת מיד, בלי עצירה</span>
-          <span><i class="key-chosen"></i> תגובה נבחרת - עוצרת, מכיילת וממשיכה</span>
-        </div>
-      </div>
-      <p class="small muted prose" style="margin-top:1rem">ההמחשה מתארת שתי דרכי תגובה לאותו רגע. היא אינה מתארת תהליך פיזיולוגי מדויק.</p>
-      <p class="muted prose" style="margin-top:1.2rem">ההרצאה אינה מציעה נוסחת קסם. היא מזמינה את המשתתפים להבין מה עלול לקרות כשהעומס עולה, ואיך אפשר להכניס יותר נוכחות, שפה משותפת וכלים קצרים אל תוך היום המקצועי.</p>
+      <p class="eyebrow">מה קורה בתוך הרגע</p>
+      <h2 class="prose">מתגובה אוטומטית לבחירה בהירה</h2>
+      <p class="muted prose">בין הגירוי לתגובה יש מרווח קצר. דווקא בישיבה משמעותית, בשיחה מורכבת או ברגע של שינוי, אין זמן להיעלם לכמה שעות כדי לחשוב. ההרצאה עוסקת במה שקורה במרווח הזה.</p>
+      <ol class="journey" aria-label="מפת מסע: לפני, מרווח, אחרי">
+        <li class="j-step"><span class="j-tag">לפני</span><strong>תגובה אוטומטית</strong><span class="j-sub">רעש · דחיפות · הצפה</span></li>
+        <li class="j-step j-mid"><span class="j-tag">מרווח</span><strong>שיטת נ.ט.כ</strong><span class="j-sub">נשימה · טפיחה · כיול</span></li>
+        <li class="j-step j-end"><span class="j-tag">אחרי</span><strong>בחירה בהירה</strong><span class="j-sub">נוכחות · דיוק · פעולה</span></li>
+      </ol>
     </div>
   </section>
 
@@ -102,15 +126,30 @@
     </div>
   </section>
 
-<section>
+<section class="band">
   <div class="shell stack enter">
-      <p class="eyebrow">מה המשתתפים מקבלים</p>
-      <h2 class="prose">הבנה, תרגול ושפה משותפת</h2>
-      <ul class="bullets" style="margin-top:1.2rem;max-width:40rem">
-        <li><strong>הבנה -</strong> מבט נגיש על הקשר בין עומס, תגובה ותפקוד.</li>
-        <li><strong>תרגול -</strong> התנסות בכלים קצרים שאפשר לזכור ולהחזיר לשימוש.</li>
-        <li><strong>שפה משותפת -</strong> נקודת פתיחה לשיח על הובלה, בחירה ואחריות.</li>
-      </ul>
+      <p class="eyebrow">מה קורה בהרצאה</p>
+      <h2 class="prose">נ.ט.כ - שלושה עוגנים שמחזירים את המושכות</h2>
+      <p class="muted prose">את הידע על מערכת העצבים אני מתרגמת לשפה פשוטה ולתרגול קצר: לזהות, לווסת ולבחור.</p>
+      <div class="grid-3" style="width:100%;margin-top:1.2rem">
+        <article class="card anchor"><span class="anchor-letter">נ</span><h3>נשימה</h3><p>שינוי קצב דרך הנשיפה.</p></article>
+        <article class="card anchor"><span class="anchor-letter">ט</span><h3>טפיחה</h3><p>עוגן תחושתי שמחזיר לכאן.</p></article>
+        <article class="card anchor"><span class="anchor-letter">כ</span><h3>כיול</h3><p>כיול תשומת הלב לצעד הבא.</p></article>
+      </div>
+    </div>
+  </section>
+
+<section>
+  <div class="shell lec-video enter">
+      <div class="stack">
+        <p class="eyebrow">טכניקה מתוך האפליקציה</p>
+        <h2 class="prose">כך זה נראה בשטח</h2>
+        <p class="muted prose">מתח מתמשך ותחושת שחיקה: תרגול שנראה מבחוץ כמו עמידה סמכותית, ומחזיר את הגוף ממצב טעון ודרוך לפוקוס. אפשר לעשות אותו באמצע היום, בין פגישות, בלי שאף אחד ישים לב.</p>
+        <a class="link" href="https://app.backtosource-mentoring.com/" target="_blank" rel="noopener noreferrer">לכל חמש הטכניקות באפליקציה ↗</a>
+      </div>
+      <video controls playsinline preload="metadata" width="1920" height="1080" aria-label="הדגמת טכניקת ויסות מתוך האפליקציה">
+        <source src="assets/video/triple-warmer-1080p.mp4" type="video/mp4">
+      </video>
     </div>
   </section>
 
@@ -127,6 +166,21 @@
     </div>
   </section>
 
+<section class="railed">
+      <div class="rail rail-r" aria-hidden="true"><canvas data-viz="rail" data-fade="left"></canvas></div>
+      <div class="rail rail-l" aria-hidden="true"><canvas data-viz="rail" data-fade="right"></canvas></div>
+  <div class="shell stack enter">
+      <p class="eyebrow">מסלול ההתקדמות</p>
+      <h2 class="prose">ההרצאה היא נקודת פתיחה</h2>
+      <p class="muted prose">מתחילים במפגש אחד. כשנוצר ערך אמיתי, ממשיכים בהדרגה.</p>
+      <ol class="ladder">
+        <li class="rung"><span class="rung-num">1</span><div><span class="rung-meta">הרצאה · 60-90 דקות</span><h3>שפה משותפת</h3><p>היכרות עם העדשה הנוירו־ביולוגית ותרגול ראשון של נ.ט.כ.</p></div></li>
+        <li class="rung"><span class="rung-num">2</span><div><span class="rung-meta">סדנה יישומית · כשלוש שעות</span><h3>עבודה על מצבים מהשטח</h3><p>ישיבות, קונפליקטים, שיחות מאתגרות והחלטות תחת עומס.</p><a class="link" href="/workshop">לפרטים על הסדנה</a></div></li>
+        <li class="rung"><span class="rung-num">3</span><div><span class="rung-meta">פעילות בוטיק · חצי יום</span><h3>קבוצה קטנה, חוויה מעמיקה</h3><p>כ־3 עד 13 בעלי תפקידים בכירים, תוכן מותאם והפקה מלאה לפי צורכי הארגון.</p><a class="link" href="/boutique-experience">לפרטים על פעילות בוטיק</a></div></li>
+      </ol>
+    </div>
+  </section>
+
 <section class="band">
   <div class="shell stack enter">
       <p class="eyebrow">למי ההרצאה מתאימה</p>
@@ -134,10 +188,9 @@
       <p class="lede prose" style="margin-bottom:.4rem">אדרבא - תצאו מהעומס עם הכוח למשימה הבאה.</p>
       <p class="muted prose">ההרצאה מיועדת לתפקידי הנהלה ומפתח שנדרשים לתפקד תחת לחץ גבוה, ורוצים להביא את הפרויקט לקו הסיום בלי לגמור על עצמם בדרך ליעד. היא נבנית בהתאמה לקהל, להקשר הארגוני ולזמן העומד לרשותכם.</p>
       <dl class="facts">
-      <div class="fact"><dt>משך</dt><dd>60–90 דקות</dd></div>
+      <div class="fact"><dt>משך</dt><dd>60-90 דקות</dd></div>
       <div class="fact"><dt>מבנה</dt><dd>הרצאה חווייתית, שיח ותרגול קצר</dd></div>
-      <div class="fact"><dt>קהל</dt><dd>צוותים בכל גודל, מנהלים/ות ותפקידי מפתח</dd></div>
-      <div class="fact"><dt>אפשרות המשך</dt><dd>סדנה יישומית או פעילות בוטיק מותאמת</dd></div>
+      <div class="fact"><dt>קהל</dt><dd>מנהלות, מנהלים ותפקידי מפתח, בכל גודל קבוצה</dd></div>
     </dl>
     </div>
   </section>
@@ -211,6 +264,7 @@
       <p class="eyebrow">הצעד הבא</p>
       <h2 class="prose">רוצים לבדוק התאמה לארגון שלכם?</h2>
       <p class="muted prose">ספרו בקצרה על הקהל ועל האתגר שמעסיק אתכם, ונחשוב יחד אם ההרצאה היא נקודת הפתיחה הנכונה.</p>
+      <p class="small muted prose" style="margin-top:.6rem">ההרצאה אינה מציעה נוסחת קסם. היא מזמינה להבין מה עלול לקרות כשהעומס עולה, ואיך מכניסים יותר נוכחות, שפה משותפת וכלים קצרים אל תוך היום המקצועי. מפת המסע בעמוד היא המחשה ואינה מתארת תהליך פיזיולוגי מדויק.</p>
       <div class="actions" style="margin-top:.5rem">
         <a class='btn btn-primary' href='/contact'>לתיאום שיחת התאמה</a>
         <a class="btn btn-ghost" href="https://app.backtosource-mentoring.com/" target="_blank" rel="noopener noreferrer"
