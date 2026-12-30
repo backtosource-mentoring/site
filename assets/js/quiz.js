@@ -57,7 +57,7 @@
       ]
     },
     {
-      text: 'Where is the organisation today on resilience and energy management?',
+      text: 'Where is the organisation today on resilience and regulation under pressure?',
       options: [
         ['At the beginning - we have not done anything on this yet', { lecture: 3 }],
         ['We have had a talk or workshop before and want to go deeper', { workshop: 3 }],
@@ -103,7 +103,7 @@
       ]
     },
     {
-      text: 'באיזה שלב הארגון נמצא היום בנושא חוסן וניהול אנרגיה?',
+      text: 'באיזה שלב הארגון נמצא היום בנושא חוסן וויסות תחת לחץ?',
       options: [
         ['בתחילת הדרך - עדיין לא עשינו כלום בנושא', { lecture: 3 }],
         ['כבר עשינו הרצאה או סדנה בעבר ורוצים להעמיק', { workshop: 3 }],
@@ -132,7 +132,7 @@
     workshop: {
       tag: 'B',
       title: 'Your starting point: the talk plus the applied workshop',
-      body: 'Your answers show the awareness is already there - what is missing is embedding it in the field: practice on real situations from daily work, so the tools do not stay theory. The route: the talk as an opening, followed by an applied workshop where the team practises difficult conversations, tense meetings and decisions under load.',
+      body: 'Your answers show the awareness is already there - what is missing is embedding it in the field: practice on real situations from daily work, so the tools do not stay theory. The route: the talk as an opening, followed by an applied workshop where the managers practise difficult conversations, tense meetings and decisions under load.',
       href: 'workshop.html', cta: 'About the workshop'
     },
     boutique: {
@@ -151,7 +151,7 @@
     workshop: {
       tag: 'ב',
       title: 'נקודת ההתחלה שלך: ההרצאה והסדנה היישומית',
-      body: 'מהתשובות עולה שיש כבר מודעות לאתגר - מה שחסר הוא הטמעה בשטח: תרגול על סיטואציות אמיתיות מהעבודה היומיומית, כדי שהכלים לא יישארו תיאוריה. המסלול המתאים: ההרצאה כפתיחה, ואחריה סדנה יישומית שבה הצוות מתרגל שיחות מאתגרות, ישיבות לחוצות וקבלת החלטות תחת עומס.',
+      body: 'מהתשובות עולה שיש כבר מודעות לאתגר - מה שחסר הוא הטמעה בשטח: תרגול על סיטואציות אמיתיות מהעבודה היומיומית, כדי שהכלים לא יישארו תיאוריה. המסלול המתאים: ההרצאה כפתיחה, ואחריה סדנה יישומית שבה המנהלים מתרגלים שיחות מאתגרות, ישיבות לחוצות וקבלת החלטות תחת עומס.',
       href: 'workshop.html', cta: 'לפרטים על הסדנה'
     },
     boutique: {
