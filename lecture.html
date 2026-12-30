@@ -54,6 +54,10 @@
 .rung .link{justify-self:start}
 .rung-num{flex:none;width:2.4rem;height:2.4rem;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;color:var(--gold);font-family:var(--serif);font-size:1.2rem}
 .rung-meta{font-size:.74rem;font-weight:700;letter-spacing:.12em;color:var(--gold)}
+.faq{margin:1rem 0 0;display:grid;gap:0;width:100%;max-width:46rem;border-top:1px solid var(--line-soft)}
+.faq div{padding:1rem 0;border-bottom:1px solid var(--line-soft)}
+.faq dt{font-family:var(--serif);font-size:var(--s-1);color:var(--bone)}
+.faq dd{margin:.3rem 0 0;color:var(--slate)}
 @media (max-width:62rem){
   .journey,.ladder{grid-template-columns:1fr}
   .j-step+.j-step{border-inline-start:0;border-top:1px solid var(--line-soft)}
@@ -91,13 +95,39 @@
       <div class="rail rail-l" aria-hidden="true"><canvas data-viz="rail" data-fade="right"></canvas></div>
   <div class="shell stack">
       <nav class="crumbs" aria-label="מיקום באתר"><a href='/'>דף הבית</a><span aria-hidden="true">·</span><span>ההרצאה מי על המושכות?</span></nav>
-      <p class="eyebrow">ההרצאה · מי על המושכות?</p>
-      <h1>הרגע שבו יודעים מה נכון לעשות, <em class="hl">ועדיין משהו נסגר.</em></h1>
-      <p class="kicker">קבלת החלטות תחת עומס, בזמן אמת</p>
+      <p class="eyebrow">מי על המושכות? · הרצאה לארגונים · 60-90 דקות</p>
+      <h1>הרצאה למנהלות ולמנהלים: להחליט בבהירות <em class="hl">גם כשהלחץ עולה.</em></h1>
+      <p class="kicker">לרגע שבו יודעים מה נכון לעשות, ועדיין משהו נסגר.</p>
       <hr class="hero-rule">
-      <p class="lede prose">מול הנהלה, משבר בצוות או רצף החלטות, הידע לא נעלם. מה שמשתנה הוא המצב שממנו ניגשים להחלטה. בהרצאה אני מראה איך מזהים את הרגע הזה ואיך מחזירים את המושכות תוך דקה, עם כלים שמתרגלים כבר באולם.</p>
-      <div class="actions"><a class='btn btn-primary' href='/contact'>לתיאום הרצאה לחברה</a><a class="btn btn-ghost" href="https://app.backtosource-mentoring.com/" target="_blank" rel="noopener noreferrer"
-   aria-label="לפתיחת האפליקציה - נפתחת באתר חיצוני בלשונית חדשה">לפתיחת האפליקציה <span class="ext" aria-hidden="true">↗</span></a></div>
+      <p class="lede prose">ישיבת הנהלה, משבר בצוות, החלטה שלא מחכה. בהרצאה לומדים לזהות את הרגע שבו הלחץ מתחיל להחליט, ומתרגלים באולם שלושה עוגנים של כדקה שמחזירים את המושכות: נשימה, טפיחה וכיול.</p>
+      <div class="actions"><a class='btn btn-primary' href='/contact'>לתיאום הרצאה לחברה</a><a class="btn btn-ghost" href="#flyer">עמוד אחד להעברה בארגון</a></div>
+    </div>
+  </section>
+
+<section class="band">
+  <div class="shell stack enter">
+      <p class="eyebrow">למי ההרצאה מתאימה</p>
+      <h2 class="prose">להגיע לקו הסיום בלי להיגמר</h2>
+      <p class="lede prose" style="margin-bottom:.4rem">אדרבא - תצאו מהעומס עם הכוח למשימה הבאה.</p>
+      <p class="muted prose">ההרצאה מיועדת לתפקידי הנהלה ומפתח שנדרשים לתפקד תחת לחץ גבוה, ורוצים להביא את הפרויקט לקו הסיום בלי לגמור על עצמם בדרך ליעד. היא נבנית בהתאמה לקהל, להקשר הארגוני ולזמן העומד לרשותכם.</p>
+      <dl class="facts">
+      <div class="fact"><dt>משך</dt><dd>60-90 דקות</dd></div>
+      <div class="fact"><dt>מבנה</dt><dd>הרצאה חווייתית, שיח ותרגול קצר</dd></div>
+      <div class="fact"><dt>קהל</dt><dd>מנהלות, מנהלים ותפקידי מפתח, בכל גודל קבוצה</dd></div>
+    </dl>
+    </div>
+  </section>
+
+<section>
+  <div class="shell stack enter">
+      <p class="eyebrow">מה אמרו משתתפים</p>
+      <h2 class="prose">מהשטח</h2>
+      <div class="quote-group">
+      <blockquote class="quote">"ההרצאה מעצימה ונותנת כלים מעשיים להתמודדות במצבי לחץ שונים."</blockquote>
+      <blockquote class="quote">"מעבירה את החומר בקלילות ונותנת תרגילים מעשיים לשימוש."</blockquote>
+      <blockquote class="quote">"ההרצאה מרתקת וגדושה במידע. אהבתי את הקשר הבלתי אמצעי עם הקהל."</blockquote>
+    </div>
+      <a class='link' href='/testimonials' style='margin-top:.4rem'>לכל ההמלצות</a>
     </div>
   </section>
 
@@ -114,6 +144,7 @@
         <li class="j-step j-mid"><span class="j-tag">מרווח</span><strong>שיטת נ.ט.כ</strong><span class="j-sub">נשימה · טפיחה · כיול</span></li>
         <li class="j-step j-end"><span class="j-tag">אחרי</span><strong>בחירה בהירה</strong><span class="j-sub">נוכחות · דיוק · פעולה</span></li>
       </ol>
+      <p class="small muted">המפה היא המחשה ואינה מתארת תהליך פיזיולוגי מדויק.</p>
     </div>
   </section>
 
@@ -156,12 +187,24 @@
 <section class="band">
   <div class="shell stack enter">
       <p class="eyebrow">מה נשאר אחרי ההרצאה</p>
-      <h2 class="prose">זיהוי. תנועה. בחירה.</h2>
-      <p class="lede prose" style="margin-bottom:.4rem">לא עוד השראה שנשארת באולם. המשתתפים יוצאים עם שפה פשוטה וכלים קצרים שאפשר להחזיר לישיבה הבאה, לשיחה מאתגרת או לרגע של אי־ודאות.</p>
+      <h2 class="prose">מה יוצאים איתו</h2>
       <dl class="facts">
-        <div class="fact"><dt>זיהוי</dt><dd>לשים לב לרגע שבו העומס מתחיל לנהל את הקשב, הדיבור וקבלת ההחלטות.</dd></div>
-        <div class="fact"><dt>תנועה</dt><dd>ליצור מרווח קצר לפני תגובה אוטומטית - דרך תשומת לב, נשימה או כיול.</dd></div>
-        <div class="fact"><dt>בחירה</dt><dd>לזהות מה חשוב עכשיו ולבחור את הצעד המדויק יותר עבור הסיטואציה.</dd></div>
+        <div class="fact"><dt>שפה</dt><dd>שפה אחת לרגע שבו הלחץ עולה.</dd></div>
+        <div class="fact"><dt>כלים</dt><dd>שלושה כלים קצרים שכבר תורגלו באולם.</dd></div>
+        <div class="fact"><dt>אפליקציה</dt><dd>האפליקציה במתנה, לתרגול בין פגישות.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+<section>
+  <div class="shell stack enter">
+      <p class="eyebrow">לפני שמזמינים</p>
+      <h2 class="prose">שאלות ותשובות</h2>
+      <dl class="faq">
+        <div><dt>כמה זמן נמשכת ההרצאה?</dt><dd>60-90 דקות.</dd></div>
+        <div><dt>למי היא מתאימה?</dt><dd>למנהלות, למנהלים ולתפקידי מפתח.</dd></div>
+        <div><dt>לכמה משתתפים?</dt><dd>לכל גודל קבוצה.</dd></div>
+        <div><dt>מתרגלים בפועל?</dt><dd>כן. שלושת העוגנים מתורגלים באולם.</dd></div>
       </dl>
     </div>
   </section>
@@ -181,67 +224,7 @@
     </div>
   </section>
 
-<section class="band">
-  <div class="shell stack enter">
-      <p class="eyebrow">למי ההרצאה מתאימה</p>
-      <h2 class="prose">להגיע לקו הסיום בלי להיגמר</h2>
-      <p class="lede prose" style="margin-bottom:.4rem">אדרבא - תצאו מהעומס עם הכוח למשימה הבאה.</p>
-      <p class="muted prose">ההרצאה מיועדת לתפקידי הנהלה ומפתח שנדרשים לתפקד תחת לחץ גבוה, ורוצים להביא את הפרויקט לקו הסיום בלי לגמור על עצמם בדרך ליעד. היא נבנית בהתאמה לקהל, להקשר הארגוני ולזמן העומד לרשותכם.</p>
-      <dl class="facts">
-      <div class="fact"><dt>משך</dt><dd>60-90 דקות</dd></div>
-      <div class="fact"><dt>מבנה</dt><dd>הרצאה חווייתית, שיח ותרגול קצר</dd></div>
-      <div class="fact"><dt>קהל</dt><dd>מנהלות, מנהלים ותפקידי מפתח, בכל גודל קבוצה</dd></div>
-    </dl>
-    </div>
-  </section>
-
-<section>
-  <div class="shell stack enter">
-      <p class="eyebrow">מה אמרו משתתפים</p>
-      <h2 class="prose">מהשטח</h2>
-      <div class="quote-group">
-      <blockquote class="quote">"ההרצאה מרתקת וגדושה במידע. אהבתי את הקשר הבלתי אמצעי עם הקהל."</blockquote>
-      <blockquote class="quote">"מחובר למציאות ומביא מידע ממקורות רבים - והמרצה פשוט מקסימה."</blockquote>
-      <blockquote class="quote">"מעבירה את החומר בקלילות ונותנת תרגילים מעשיים לשימוש."</blockquote>
-      <blockquote class="quote">"ההרצאה מעצימה ונותנת כלים מעשיים להתמודדות במצבי לחץ שונים."</blockquote>
-    </div>
-      <a class='link' href='/testimonials' style='margin-top:.4rem'>לכל ההמלצות</a>
-    </div>
-  </section>
-
-<section class="band railed">
-      <div class="rail rail-r" aria-hidden="true"><canvas data-viz="rail" data-fade="left"></canvas></div>
-      <div class="rail rail-l" aria-hidden="true"><canvas data-viz="rail" data-fade="right"></canvas></div>
-  <div class="shell stack enter">
-      <p class="eyebrow">שאלון התאמה</p>
-      <h2 class="prose">מה הכי נכון לכם להתחיל איתו?</h2>
-      <p class="muted prose">חמש שאלות, כדקה. בסוף תקבלו תמונה ברורה של מה שיכול לעזור לכם ולצוות שלכם כרגע.</p>
-
-      <div class="quiz" id="quiz" style="margin-top:1.5rem">
-        <p class="visually-hidden" data-quiz="live" role="status" aria-live="polite"></p>
-
-        <div data-quiz="intro">
-          <h3>בדיקת התאמה</h3>
-          <ul class="quiz-meta">
-            <li>5 שאלות</li><li>כדקה</li><li>תוצאה מותאמת</li>
-          </ul>
-          <button class="btn btn-primary" type="button" data-quiz="start">להתחיל</button>
-        </div>
-
-        <div data-quiz="play" hidden>
-          <div class="quiz-track"><div class="quiz-bar" data-quiz="bar"></div></div>
-          <p class="quiz-step" data-quiz="progress"></p>
-          <h3 class="quiz-q" data-quiz="question" tabindex="-1"></h3>
-          <div class="quiz-opts" data-quiz="options"></div>
-          <div class="quiz-nav"><button class="quiz-back" type="button" data-quiz="back" hidden>חזרה</button></div>
-        </div>
-
-        <div data-quiz="result" hidden></div>
-      </div>
-    </div>
-  </section>
-
-<section>
+<section id="flyer">
   <div class="shell stack enter">
       <p class="eyebrow">להורדה</p>
       <h2 class="prose">הפלייר של ההרצאה</h2>
@@ -264,11 +247,8 @@
       <p class="eyebrow">הצעד הבא</p>
       <h2 class="prose">רוצים לבדוק התאמה לארגון שלכם?</h2>
       <p class="muted prose">ספרו בקצרה על הקהל ועל האתגר שמעסיק אתכם, ונחשוב יחד אם ההרצאה היא נקודת הפתיחה הנכונה.</p>
-      <p class="small muted prose" style="margin-top:.6rem">ההרצאה אינה מציעה נוסחת קסם. היא מזמינה להבין מה עלול לקרות כשהעומס עולה, ואיך מכניסים יותר נוכחות, שפה משותפת וכלים קצרים אל תוך היום המקצועי. מפת המסע בעמוד היא המחשה ואינה מתארת תהליך פיזיולוגי מדויק.</p>
       <div class="actions" style="margin-top:.5rem">
         <a class='btn btn-primary' href='/contact'>לתיאום שיחת התאמה</a>
-        <a class="btn btn-ghost" href="https://app.backtosource-mentoring.com/" target="_blank" rel="noopener noreferrer"
-   aria-label="לפתיחת האפליקציה - נפתחת באתר חיצוני בלשונית חדשה">לפתיחת האפליקציה <span class="ext" aria-hidden="true">↗</span></a>
       </div>
     </div>
   </section>
@@ -302,7 +282,7 @@
         <h4>יצירת קשר</h4>
         <ul>
           <li><a href="https://app.backtosource-mentoring.com/" target="_blank" rel="noopener noreferrer">האפליקציה ↗</a></li>
-          <li><a href="https://wa.me/972539232024?text=%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A0%D7%95%D7%A1%D7%A4%D7%99%D7%9D%20%D7%90%D7%95%D7%93%D7%95%D7%AA%20%D7%94%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA%20%D7%A9%D7%9C%D7%9A%20%D7%9C%D7%97%D7%91%D7%A8%D7%94%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener noreferrer">WhatsApp · 053-923-2024</a></li>
+          <li><a href="https://wa.me/972539232024?text=%D7%94%D7%99%D7%99%20%D7%90%D7%A1%D7%AA%D7%A8%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%A2%D7%9E%D7%95%D7%93%20%D7%94%D7%94%D7%A8%D7%A6%D7%90%D7%94%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D." target="_blank" rel="noopener noreferrer">WhatsApp · 053-923-2024</a></li>
           <li><a href="mailto:backtosource.mentoring@gmail.com?subject=%D7%A4%D7%A0%D7%99%D7%99%D7%94%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20-%20%D7%91%D7%A7%D7%A9%D7%AA%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D&body=%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A0%D7%95%D7%A1%D7%A4%D7%99%D7%9D%20%D7%90%D7%95%D7%93%D7%95%D7%AA%20%D7%94%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA%20%D7%A9%D7%9C%D7%9A%20%D7%9C%D7%97%D7%91%D7%A8%D7%94%20%D7%A9%D7%9C%D7%99">backtosource.mentoring@gmail.com</a></li>
         </ul>
         <div class="socials"><a class="social" href="https://www.facebook.com/BeckToSource.Mentoring/" target="_blank" rel="noopener noreferrer" aria-label="פייסבוק - נפתח בלשונית חדשה"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 9H15V6.5h-1.8c-2 0-3.2 1.2-3.2 3.3V11H8v2.5h2V21h2.6v-7.5h2l.4-2.5h-2.4V10c0-.7.3-1 .9-1z"/></svg></a><a class="social" href="https://www.linkedin.com/company/neurobiology/about/" target="_blank" rel="noopener noreferrer" aria-label="לינקדאין - עמוד עסקי - נפתח בלשונית חדשה"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.9 8.2a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2zM5.6 19.5h2.6V9.7H5.6v9.8zm5 0h2.6v-5.2c0-1.4.9-1.8 1.5-1.8s1.4.5 1.4 1.8v5.2h2.6v-5.5c0-2.6-1.5-3.9-3.2-3.9-1.1 0-1.9.5-2.3 1.2V9.7h-2.6v9.8z"/></svg></a><a class="social" href="https://www.linkedin.com/in/esther7777" target="_blank" rel="noopener noreferrer" aria-label="לינקדאין - פרופיל אישי - נפתח בלשונית חדשה"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.9 8.2a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2zM5.6 19.5h2.6V9.7H5.6v9.8zm5 0h2.6v-5.2c0-1.4.9-1.8 1.5-1.8s1.4.5 1.4 1.8v5.2h2.6v-5.5c0-2.6-1.5-3.9-3.2-3.9-1.1 0-1.9.5-2.3 1.2V9.7h-2.6v9.8z"/></svg></a></div>
@@ -318,8 +298,6 @@
 
 <nav class="dock" aria-label="פעולות מהירות">
   <a class='btn btn-primary' href='/contact'>לתיאום שיחת התאמה</a>
-  <a class="btn btn-ghost" href="https://app.backtosource-mentoring.com/" target="_blank" rel="noopener noreferrer"
-     aria-label="האפליקציה - נפתחת באתר חיצוני בלשונית חדשה">האפליקציה ↗</a>
 </nav>
 
 <a class="app-fab" id="appFab" href="https://app.backtosource-mentoring.com/"
