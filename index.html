@@ -65,11 +65,11 @@
       <div class="rail rail-l" aria-hidden="true"><canvas data-viz="rail" data-fade="right"></canvas></div>
   <div class="shell hero-grid">
     <div class="stack">
-      <p class="eyebrow reveal" style="--d:80ms">הרצאות · סדנאות · פעילות בוטיק</p>
-      <h1 class="reveal" style="--d:180ms">כלים מעשיים למנהיגות <em class="hl">צלולה</em> תחת עומס</h1>
+      <p class="eyebrow reveal" style="--d:80ms">לחברות ולארגונים</p>
+      <h1 class="reveal" style="--d:180ms">הרצאות וסדנאות למנהלות ולמנהלים: להחליט בבהירות <em class="hl">כשהלחץ עולה.</em></h1>
       <hr class="hero-rule">
       <p class="lede prose reveal" style="--d:340ms">
-        כשקצב העבודה גבוה והאחריות כבדה, הדרך שבה אנחנו מגיבים משפיעה על האופן שבו אנחנו חושבים, מדברים ומחליטים. אסתר מיכל קציר מפתחת ומיישמת מתודולוגיה לתפקידי הנהלה ומפתח, שמחברת בין גוף, ויסות וחשיבה בהירה - כדי לאפשר עצירה, כיול ופעולה מתוך בחירה.
+        אני מלמדת הנהלות ותפקידי מפתח לזהות את הרגע שבו הלחץ מתחיל להחליט במקומם, ולחזור לבהירות עם שלושה עוגנים קצרים: נשימה, טפיחה וכיול. מתרגלים במפגש, וחוזרים לזה בישיבה הבאה.
       </p>
       <div class="actions reveal" style="--d:460ms">
         <a class='btn btn-primary' href='/contact'>לתיאום שיחת התאמה</a>
@@ -84,14 +84,63 @@
   </div>
 </section>
 
-<!-- ============ רצועת האפליקציה ============ -->
-<div class="app-strip">
-  <div class="shell app-strip-in">
-    <p><strong>האפליקציה:</strong> עוגן קצר וזמין בטלפון, לתרגול אישי לפני, תוך כדי או אחרי יום עבודה עמוס. היא אינה מחליפה את ההרצאה או הסדנה.</p>
-    <a class="btn btn-ghost" href="https://app.backtosource-mentoring.com/" target="_blank" rel="noopener noreferrer"
-       aria-label="פתחו את האפליקציה בטלפון - נפתחת באתר חיצוני בלשונית חדשה">פתחו את האפליקציה <span class="ext" aria-hidden="true">↗</span></a>
+<!-- ============ שירותים ============ -->
+<section id="services">
+  <div class="shell stack enter">
+    <p class="eyebrow">השירותים</p>
+    <h2 class="prose">הרצאה או סדנה?</h2>
+    <div class="grid-3" style="width:100%;margin-top:1.7rem">
+      <article class="card">
+        <h3>ההרצאה מי על המושכות?</h3>
+        <p>הרצאה של 60–90 דקות לתפקידי הנהלה ואנשי מפתח. היא פותחת שיחה חדשה על הקשר בין עומס, תגובות אוטומטיות, תפקוד וקבלת החלטות - ומשלבת תובנות, סיפורים, תרגול וכלים מעשיים.</p>
+        <a class='link' href='/lecture'>לפרטים על ההרצאה</a>
+      </article>
+      <article class="card">
+        <h3>הסדנה היישומית</h3>
+        <p>סדנה של כשלוש שעות שמעמיקה את העקרונות דרך סיטואציות מהשטח: ישיבות, קונפליקטים, שיחות מאתגרות והחלטות תחת עומס. הפורמט מותאם למנהלות, למנהלים ולצרכים של הארגון.</p>
+        <a class='link' href='/workshop'>לפרטים על הסדנה</a>
+      </article>
+      <article class="card">
+        <h3>פעילות בוטיק</h3>
+        <p>חצי יום לקבוצה קטנה של כ־3–13 משתתפים/ות, עם תוכן מותאם, תרגול ושיח במיקום ייחודי ביפו או במיקום שנבחר יחד. ניתן לשלב הפקה מלאה לפי צורכי הארגון.</p>
+        <a class='link' href='/boutique-experience'>לפרטים על פעילות בוטיק</a>
+      </article>
+    </div>
   </div>
-</div>
+</section>
+
+<!-- ============ שאלון התאמה ============ -->
+<section id="quiz-fit" class="band railed">
+      <div class="rail rail-r" aria-hidden="true"><canvas data-viz="rail" data-fade="left"></canvas></div>
+      <div class="rail rail-l" aria-hidden="true"><canvas data-viz="rail" data-fade="right"></canvas></div>
+  <div class="shell stack enter">
+      <p class="eyebrow">שאלון התאמה</p>
+      <h2 class="prose">מה הכי נכון לכם להתחיל איתו?</h2>
+      <p class="muted prose">חמש שאלות, כדקה. בסוף תקבלו תמונה ברורה של מה שיכול לעזור לכם ולצוות שלכם כרגע.</p>
+
+      <div class="quiz" id="quiz" style="margin-top:1.5rem">
+        <p class="visually-hidden" data-quiz="live" role="status" aria-live="polite"></p>
+
+        <div data-quiz="intro">
+          <h3>בדיקת התאמה</h3>
+          <ul class="quiz-meta">
+            <li>5 שאלות</li><li>כדקה</li><li>תוצאה מותאמת</li>
+          </ul>
+          <button class="btn btn-primary" type="button" data-quiz="start">להתחיל</button>
+        </div>
+
+        <div data-quiz="play" hidden>
+          <div class="quiz-track"><div class="quiz-bar" data-quiz="bar"></div></div>
+          <p class="quiz-step" data-quiz="progress"></p>
+          <h3 class="quiz-q" data-quiz="question" tabindex="-1"></h3>
+          <div class="quiz-opts" data-quiz="options"></div>
+          <div class="quiz-nav"><button class="quiz-back" type="button" data-quiz="back" hidden>חזרה</button></div>
+        </div>
+
+        <div data-quiz="result" hidden></div>
+      </div>
+    </div>
+  </section>
 
 <!-- ============ הבעיה ============ -->
 <section id="challenge" class="railed">
@@ -218,31 +267,6 @@
   </div>
 </div>
 
-<!-- ============ שירותים ============ -->
-<section id="services">
-  <div class="shell stack enter">
-    <p class="eyebrow">השירותים</p>
-    <h2 class="prose">שלושה פורמטים. התאמה אחת מדויקת לצורך שלכם.</h2>
-    <div class="grid-3" style="width:100%;margin-top:1.7rem">
-      <article class="card">
-        <h3>ההרצאה מי על המושכות?</h3>
-        <p>הרצאה של 60–90 דקות לתפקידי הנהלה, צוותים ואנשי מפתח. היא פותחת שיחה חדשה על הקשר בין עומס, תגובות אוטומטיות, תפקוד וקבלת החלטות - ומשלבת תובנות, סיפורים, תרגול וכלים מעשיים.</p>
-        <a class='link' href='/lecture'>לפרטים על ההרצאה</a>
-      </article>
-      <article class="card">
-        <h3>הסדנה היישומית</h3>
-        <p>סדנה של כשלוש שעות שמעמיקה את העקרונות דרך סיטואציות מהשטח: ישיבות, קונפליקטים, שיחות מאתגרות והחלטות תחת עומס. הפורמט מותאם לצוות, למנהלים/ות ולצרכים של הארגון.</p>
-        <a class='link' href='/workshop'>לפרטים על הסדנה</a>
-      </article>
-      <article class="card">
-        <h3>פעילות בוטיק</h3>
-        <p>חצי יום לקבוצה קטנה של כ־3–13 משתתפים/ות, עם תוכן מותאם, תרגול ושיח במיקום ייחודי ביפו או במיקום שנבחר יחד. ניתן לשלב הפקה מלאה לפי צורכי הארגון.</p>
-        <a class='link' href='/boutique-experience'>לפרטים על פעילות בוטיק</a>
-      </article>
-    </div>
-  </div>
-</section>
-
 <!-- ============ למי זה מתאים ============ -->
 <section id="audience" style="padding-top:0">
   <div class="shell stack enter">
@@ -264,7 +288,7 @@
     <p class="eyebrow">המלצות</p>
     <h2 class="prose">מה משתתפים מספרים</h2>
     <div class="grid-2" style="width:100%;margin-top:1.4rem;gap:1.9rem 2.4rem">
-      <blockquote class="quote">"מאוד התחברתי לצורה שבה את מדברת - זה היה מעולה, במיוחד כי את לא מונוטונית."</blockquote>
+      <blockquote class="quote">"ההרצאה מעצימה ונותנת כלים מעשיים להתמודדות במצבי לחץ שונים."</blockquote>
       <blockquote class="quote">"ההרצאה מרתקת וגדושה במידע. אהבתי את הקשר הבלתי אמצעי עם הקהל."</blockquote>
       <blockquote class="quote">"מעבירה את החומר בקלילות ונותנת תרגילים מעשיים לשימוש."</blockquote>
       <blockquote class="quote">"ישר התחברתי לשפה, למקצועיות, לאישיות ולפשטות. אדם משימתי כמוני מוצא פה עומק אמיתי."</blockquote>
@@ -310,8 +334,7 @@
       <a class="btn btn-ghost" href="https://app.backtosource-mentoring.com/" target="_blank" rel="noopener noreferrer"
          aria-label="לפתיחת האפליקציה - נפתחת באתר חיצוני בלשונית חדשה">לפתיחת האפליקציה <span class="ext" aria-hidden="true">↗</span></a>
     </div>
-    <p class="muted prose" style="margin-top:1rem">ומי שרוצה להמשיך לחשוב על זה: <a class='link' href='/newsletter'>המכתב השבועי</a>, מחקר אחד בשבוע על החלטות תחת לחץ.</p>
-  </div>
+</div>
 </section>
 
 <!-- ============ פוטר ============ -->
@@ -345,7 +368,7 @@
         <h4>יצירת קשר</h4>
         <ul>
           <li><a href="https://app.backtosource-mentoring.com/" target="_blank" rel="noopener noreferrer">האפליקציה ↗</a></li>
-          <li><a href="https://wa.me/972539232024?text=%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A0%D7%95%D7%A1%D7%A4%D7%99%D7%9D%20%D7%90%D7%95%D7%93%D7%95%D7%AA%20%D7%94%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA%20%D7%A9%D7%9C%D7%9A%20%D7%9C%D7%97%D7%91%D7%A8%D7%94%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener noreferrer">WhatsApp · 053-923-2024</a></li>
+          <li><a href="https://wa.me/972539232024?text=%D7%94%D7%99%D7%99%20%D7%90%D7%A1%D7%AA%D7%A8%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D." target="_blank" rel="noopener noreferrer">WhatsApp · 053-923-2024</a></li>
           <li><a href="mailto:backtosource.mentoring@gmail.com?subject=%D7%A4%D7%A0%D7%99%D7%99%D7%94%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20-%20%D7%91%D7%A7%D7%A9%D7%AA%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D&body=%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A0%D7%95%D7%A1%D7%A4%D7%99%D7%9D%20%D7%90%D7%95%D7%93%D7%95%D7%AA%20%D7%94%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA%20%D7%A9%D7%9C%D7%9A%20%D7%9C%D7%97%D7%91%D7%A8%D7%94%20%D7%A9%D7%9C%D7%99">backtosource.mentoring@gmail.com</a></li>
         </ul>
         <div class="socials"><a class="social" href="https://www.facebook.com/BeckToSource.Mentoring/" target="_blank" rel="noopener noreferrer" aria-label="פייסבוק - נפתח בלשונית חדשה"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 9H15V6.5h-1.8c-2 0-3.2 1.2-3.2 3.3V11H8v2.5h2V21h2.6v-7.5h2l.4-2.5h-2.4V10c0-.7.3-1 .9-1z"/></svg></a><a class="social" href="https://www.linkedin.com/company/neurobiology/about/" target="_blank" rel="noopener noreferrer" aria-label="לינקדאין - עמוד עסקי - נפתח בלשונית חדשה"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.9 8.2a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2zM5.6 19.5h2.6V9.7H5.6v9.8zm5 0h2.6v-5.2c0-1.4.9-1.8 1.5-1.8s1.4.5 1.4 1.8v5.2h2.6v-5.5c0-2.6-1.5-3.9-3.2-3.9-1.1 0-1.9.5-2.3 1.2V9.7h-2.6v9.8z"/></svg></a><a class="social" href="https://www.linkedin.com/in/esther7777" target="_blank" rel="noopener noreferrer" aria-label="לינקדאין - פרופיל אישי - נפתח בלשונית חדשה"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.9 8.2a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2zM5.6 19.5h2.6V9.7H5.6v9.8zm5 0h2.6v-5.2c0-1.4.9-1.8 1.5-1.8s1.4.5 1.4 1.8v5.2h2.6v-5.5c0-2.6-1.5-3.9-3.2-3.9-1.1 0-1.9.5-2.3 1.2V9.7h-2.6v9.8z"/></svg></a></div>
@@ -374,5 +397,6 @@
 
 <script src="assets/js/site.js" defer></script>
 <script src="assets/js/instruments.js" defer></script>
+<script src="assets/js/quiz.js" defer></script>
 </body>
 </html>
