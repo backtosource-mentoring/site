@@ -87,8 +87,8 @@
           <span class="hint" id="h-name">איך לפנות אליך?</span>
         </div>
         <div class="field">
-          <label for="f-org">ארגון</label>
-          <input id="f-org" name="org" type="text" autocomplete="organization" aria-describedby="h-org">
+          <label for="f-org">ארגון<span class="req" aria-hidden="true">*</span></label>
+          <input id="f-org" name="org" type="text" autocomplete="organization" required aria-describedby="h-org">
           <span class="hint" id="h-org">שם החברה או הארגון</span>
         </div>
         <div class="field">
@@ -97,13 +97,13 @@
           <span class="hint" id="h-role">לדוגמה: סמנכ״לית משאבי אנוש, מנהל צוות</span>
         </div>
         <div class="field">
-          <label for="f-phone">טלפון<span class="req" aria-hidden="true">*</span></label>
-          <input id="f-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="h-phone">
-          <span class="hint" id="h-phone">נשתמש בו רק לצורך חזרה לפנייה</span>
+          <label for="f-phone">טלפון</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="h-phone">
+          <span class="hint" id="h-phone">טלפון או דוא״ל, מספיק אחד מהם</span>
         </div>
         <div class="field field-wide">
-          <label for="f-email">דוא״ל<span class="req" aria-hidden="true">*</span></label>
-          <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="h-email">
+          <label for="f-email">דוא״ל</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" aria-describedby="h-email">
           <span class="hint" id="h-email">כתובת לקבלת פרטים והצעה</span>
         </div>
 
@@ -113,7 +113,6 @@
             <label class="check"><input type="checkbox" name="interest" value="הרצאה"> הרצאה מי על המושכות?</label>
             <label class="check"><input type="checkbox" name="interest" value="סדנה"> סדנה יישומית</label>
             <label class="check"><input type="checkbox" name="interest" value="בוטיק"> פעילות בוטיק</label>
-            <label class="check"><input type="checkbox" name="interest" value="אפליקציה"> האפליקציה</label>
             <label class="check"><input type="checkbox" name="interest" value="אחר"> אחר</label>
           </div>
         </fieldset>
@@ -129,7 +128,7 @@
           </select>
         </div>
         <div class="field field-wide">
-          <label for="f-note">מה חשוב שנדע?</label>
+          <label for="f-note">מה קרה אצלכם שהביא אתכם לחפש הרצאה עכשיו?</label>
           <textarea id="f-note" name="note" aria-describedby="h-note"></textarea>
           <span class="hint" id="h-note">אתגר, מועד מועדף או כל מידע רלוונטי</span>
         </div>
@@ -245,5 +244,11 @@
 
 <script src="assets/js/site.js" defer></script>
 <script src="assets/js/instruments.js" defer></script>
+<script>
+{const f=document.getElementById('contactForm'),ph=document.getElementById('f-phone'),em=document.getElementById('f-email');
+const chk=()=>{const none=!ph.value.trim()&&!em.value.trim();ph.setCustomValidity(none?'נא למלא טלפון או דוא״ל':'');return !none};
+ph.addEventListener('input',chk);em.addEventListener('input',chk);
+f.addEventListener('submit',e=>{if(!chk()){e.preventDefault();ph.reportValidity()}});}
+</script>
 </body>
 </html>
